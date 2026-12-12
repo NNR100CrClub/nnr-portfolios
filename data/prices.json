@@ -1,79 +1,79 @@
 {
-  "last_updated": "2026-12-11T02:10:24",
+  "last_updated": "2026-12-12T01:59:15",
   "source": "Yahoo Finance via yfinance",
   "prices": {
     "QQQ": {
-      "price": 653.69,
+      "price": 632.6,
       "change_pct": 0.0,
       "name": "Invesco QQQ Trust (Nasdaq 100)"
     },
     "VGT": {
-      "price": 105.07,
+      "price": 100.83,
       "change_pct": 0.0,
       "name": "Vanguard Information Technology ETF"
     },
     "SOXX": {
-      "price": 135.55,
+      "price": 128.74,
       "change_pct": 0.0,
       "name": "iShares Semiconductor ETF"
     },
     "ARKK": {
-      "price": 72.06,
+      "price": 68.83,
       "change_pct": 0.0,
       "name": "ARK Innovation ETF"
     },
     "SCHD": {
-      "price": 35.18,
+      "price": 0.0,
       "change_pct": 0.0,
       "name": "Schwab US Dividend Equity ETF"
     },
     "SPY": {
-      "price": 724.75,
+      "price": 703.5,
       "change_pct": 0.0,
       "name": "SPDR S&P 500 ETF Trust"
     },
     "VNQ": {
-      "price": 96.28,
+      "price": 94.43,
       "change_pct": 0.0,
       "name": "Vanguard Real Estate ETF"
     },
     "TLT": {
-      "price": 81.07,
+      "price": 81.55,
       "change_pct": 0.0,
       "name": "iShares 20+ Year Treasury Bond ETF"
     },
     "GLD": {
-      "price": 352.71,
+      "price": 338.14,
       "change_pct": 0.0,
       "name": "SPDR Gold Shares ETF"
     },
     "INFY.NS": {
-      "price": 1252.8,
+      "price": 1228.0,
       "change_pct": 0.0,
       "name": "Infosys Ltd"
     },
     "WIPRO.NS": {
-      "price": 204.29,
+      "price": 200.03,
       "change_pct": 0.0,
       "name": "Wipro Ltd"
     },
     "SUNPHARMA.NS": {
-      "price": 1937.1,
+      "price": 1918.0,
       "change_pct": 0.0,
       "name": "Sun Pharmaceutical Industries"
     },
     "DRREDDY.NS": {
-      "price": 1444.0,
+      "price": 1417.0,
       "change_pct": 0.0,
       "name": "Dr. Reddy's Laboratories"
     },
     "PAGEIND.NS": {
-      "price": 31705.0,
+      "price": 31525.0,
       "change_pct": 0.0,
       "name": "Page Industries Ltd"
     },
     "TCS.NS": {
-      "price": 2693.0,
+      "price": 2670.1,
       "change_pct": 0.0,
       "name": "Tata Consultancy Services"
     }
