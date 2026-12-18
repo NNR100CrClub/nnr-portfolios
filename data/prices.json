@@ -1,80 +1,80 @@
 {
-  "last_updated": "2026-12-17T15:29:36",
+  "last_updated": "2026-12-18T15:29:23",
   "source": "Yahoo Finance via yfinance",
   "prices": {
     "QQQ": {
-      "price": 658.4,
-      "change_pct": 3.05,
+      "price": 669.27,
+      "change_pct": 0.28,
       "name": "Invesco QQQ Trust (Nasdaq 100)"
     },
     "VGT": {
-      "price": 105.28,
-      "change_pct": 3.51,
+      "price": 107.48,
+      "change_pct": 0.37,
       "name": "Vanguard Information Technology ETF"
     },
     "SOXX": {
-      "price": 144.96,
-      "change_pct": 5.93,
+      "price": 144.21,
+      "change_pct": -3.07,
       "name": "iShares Semiconductor ETF"
     },
     "ARKK": {
-      "price": 73.9,
-      "change_pct": 4.03,
+      "price": 75.73,
+      "change_pct": 1.01,
       "name": "ARK Innovation ETF"
     },
     "SCHD": {
-      "price": 33.49,
-      "change_pct": 0.98,
+      "price": 34.04,
+      "change_pct": 1.03,
       "name": "Schwab US Dividend Equity ETF"
     },
     "SPY": {
-      "price": 711.68,
-      "change_pct": 2.23,
+      "price": 721.48,
+      "change_pct": 0.33,
       "name": "SPDR S&P 500 ETF Trust"
     },
     "VNQ": {
-      "price": 95.33,
-      "change_pct": 0.52,
+      "price": 96.38,
+      "change_pct": 0.48,
       "name": "Vanguard Real Estate ETF"
     },
     "TLT": {
-      "price": 80.86,
-      "change_pct": -0.96,
+      "price": 80.32,
+      "change_pct": -0.33,
       "name": "iShares 20+ Year Treasury Bond ETF"
     },
     "GLD": {
-      "price": 336.23,
-      "change_pct": 0.34,
+      "price": 332.74,
+      "change_pct": -1.9,
       "name": "SPDR Gold Shares ETF"
     },
     "INFY.NS": {
-      "price": 1095.2,
-      "change_pct": -2.89,
+      "price": 1098.9,
+      "change_pct": 0.34,
       "name": "Infosys Ltd"
     },
     "WIPRO.NS": {
-      "price": 187.7,
-      "change_pct": -0.51,
+      "price": 186.8,
+      "change_pct": -0.48,
       "name": "Wipro Ltd"
     },
     "SUNPHARMA.NS": {
-      "price": 2075.0,
-      "change_pct": -0.45,
+      "price": 2170.8,
+      "change_pct": 4.62,
       "name": "Sun Pharmaceutical Industries"
     },
     "DRREDDY.NS": {
-      "price": 1395.1,
-      "change_pct": 1.76,
+      "price": 1385.7,
+      "change_pct": -0.67,
       "name": "Dr. Reddy's Laboratories"
     },
     "PAGEIND.NS": {
-      "price": 30505.0,
-      "change_pct": -0.11,
+      "price": 30255.0,
+      "change_pct": -0.82,
       "name": "Page Industries Ltd"
     },
     "TCS.NS": {
-      "price": 2495.0,
-      "change_pct": -2.62,
+      "price": 2540.0,
+      "change_pct": 1.8,
       "name": "Tata Consultancy Services"
     }
   }
